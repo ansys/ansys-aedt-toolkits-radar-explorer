@@ -44,7 +44,7 @@ temp_dir = tempfile.TemporaryDirectory(suffix="_ansys")
 
 # ## Get example project
 
-car_original = r"example_models\geometries\car_stl.stl"
+car_original = "example_models/geometries/car_stl.stl"
 car = Path(temp_dir.name) / "car.stl"
 shutil.copy(car_original, car)
 

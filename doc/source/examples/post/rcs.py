@@ -21,7 +21,7 @@ from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSPl
 
 # ## Get metadata
 
-metadata = r"..\example_models\rcs_data\VV_Trihedral_RCS.json"
+metadata = "../example_models/rcs_data/VV_Trihedral_RCS.json"
 
 
 # ## Load RCS
