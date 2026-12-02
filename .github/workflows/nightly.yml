@@ -11,7 +11,7 @@ env:
   LIBRARY_NAMESPACE: 'ansys.aedt.toolkits.radar_explorer'
   MAIN_PYTHON_VERSION: '3.14'
   ON_CI: True
-  TESTS_PYTHON_VERSIONS: '3.10'
+  TESTS_PYTHON_VERSIONS: '3.12'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
