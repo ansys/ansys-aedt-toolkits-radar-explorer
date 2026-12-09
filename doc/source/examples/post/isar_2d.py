@@ -21,7 +21,7 @@ from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSPl
 
 # ## Get metadata
 
-metadata_vv = r"..\example_models\isar_2d_data\HH_Spheres_ISAR2D.json"
+metadata_vv = "../example_models/isar_2d_data/HH_Spheres_ISAR2D.json"
 
 # ## Load RCS
 
