@@ -21,7 +21,7 @@ from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSPl
 
 # ## Get metadata
 
-metadata_vv = r"..\example_models\waterfall_data\VV_Spheres_Waterfall.json"
+metadata_vv = "../example_models/waterfall_data/VV_Spheres_Waterfall.json"
 
 # ## Load RCS
 
