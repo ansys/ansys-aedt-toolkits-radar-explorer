@@ -118,6 +118,7 @@ jobs:
           token: ${{ secrets.PYANSYS_CI_BOT_TOKEN }}
           dev-mode: ${{ github.ref != 'refs/heads/main' }}
           extra-targets: 'freeze'
+          hide-log: false
 
   check-actions:
     name: "Check GitHub Actions security"
