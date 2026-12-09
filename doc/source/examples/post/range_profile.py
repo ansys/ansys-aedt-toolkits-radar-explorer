@@ -21,10 +21,10 @@ from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSPl
 
 # ## Get metadata
 
-metadata_vh = r"..\example_models\range_profile_data\VH_Spheres_Range.json"
-metadata_hh = r"..\example_models\range_profile_data\HH_Spheres_Range.json"
-metadata_vv = r"..\example_models\range_profile_data\VV_Spheres_Range.json"
-metadata_hv = r"..\example_models\range_profile_data\HV_Spheres_Range.json"
+metadata_vh = "../example_models/range_profile_data/VH_Spheres_Range.json"
+metadata_hh = "../example_models/range_profile_data/HH_Spheres_Range.json"
+metadata_vv = "../example_models/range_profile_data/VV_Spheres_Range.json"
+metadata_hv = "../example_models/range_profile_data/HV_Spheres_Range.json"
 
 # ## Load RCS
 
