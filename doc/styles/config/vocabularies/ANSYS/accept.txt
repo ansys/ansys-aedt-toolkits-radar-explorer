@@ -44,4 +44,5 @@ matplotlib
 Python
 Radar Explorer Toolkit
 Colormap
-[Ss]ynopsys
+synopsys
+Synopsys
