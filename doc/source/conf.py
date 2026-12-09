@@ -220,7 +220,17 @@ nbsphinx_custom_formats = {
     ".py": ["jupytext.reads", {"fmt": ""}],
 }
 
-exclude_patterns = ["_build", "sphinx_boogergreen_theme_1", "Thumbs.db", ".DS_Store", "*.txt", "conf.py"]
+# ``get_rcs_IE.py`` is not listed in any toctree and needs a project that is not
+# available in the repository, so it is not executed.
+exclude_patterns = [
+    "_build",
+    "sphinx_boogergreen_theme_1",
+    "Thumbs.db",
+    ".DS_Store",
+    "*.txt",
+    "conf.py",
+    "examples/get_rcs_IE.py",
+]
 
 # -- Options for LaTeX output ------------------------------------------------
 
