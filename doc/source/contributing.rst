@@ -70,7 +70,7 @@ This project uses `pre-commit <https://pre-commit.com/>`_. Install it:
    pip install pre-commit
    run pre-commit install
 
-With each commit you make, ``pre-commit``runs to ensure that you have
+With each commit you make, ``pre-commit`` runs to ensure that you have
 followed project style guidelines. The output looks like this:
 
 .. code::
