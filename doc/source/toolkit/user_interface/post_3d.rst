@@ -16,7 +16,7 @@ You have five 3D postprocessing categories:
 .. note::
 
     - You can access :ref:`3D settings <settings_3d>` to change the plot settings.
-    - In the following images, **Solution** is set to **rcs_scenario**, which is for a car.
+    - In the following images, **Solution** is set to **rcs scenario**, which is for a car.
 
 .. _rcs_3d:
 
