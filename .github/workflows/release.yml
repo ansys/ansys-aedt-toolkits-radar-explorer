@@ -108,7 +108,7 @@ jobs:
       fail-fast: false
       matrix:
         os : [windows-latest, ubuntu-latest]
-        python: ['3.12', '3.13']
+        python: ['3.12', '3.13', '3.14', '3.15']
     steps:
       - uses: ansys/actions/build-wheelhouse@06390ed64756cfc992121a6d6626a811e352c0e9 #v11.2.1
         with:
@@ -116,6 +116,11 @@ jobs:
           operating-system: ${{ matrix.os }}
           python-version: ${{ matrix.python }}
           whitelist-license-check: 'PySide6 PySide6_Addons PySide6_Essentials PySide6_Pdf PySide6_WebEngine shiboken6'
+
+      - name: Check API-only installation
+        env:
+          MPLBACKEND: Agg
+        run: uv run --frozen --no-dev python tests/api_install_smoke.py
 
 
   build-application-windows:
@@ -338,7 +343,7 @@ jobs:
           prune-cache: true
 
       - name: Install packages for testing
-        run: uv sync --frozen --group tests --no-dev
+        run: uv sync --frozen --extra ui --group tests --no-dev
 
       - name: Test API
         timeout-minutes: 30
@@ -427,7 +432,7 @@ jobs:
           prune-cache: true
 
       - name: Install packages for testing
-        run: uv sync --frozen --group tests --no-dev
+        run: uv sync --frozen --extra ui --group tests --no-dev
 
       - name: Test API
         timeout-minutes: 15

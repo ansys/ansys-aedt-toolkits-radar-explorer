@@ -17,13 +17,13 @@ You can be up and running with four lines of code:
 
    git clone https://github.com/ansys/ansys-aedt-toolkits-radar-explorer
    cd ansys-aedt-toolkits-radar-explorer
-   pip install -e .
+   pip install -e ".[ui]"
 
 Run it with this code:
 
 .. code:: bash
 
-   run_toolkit
+   python -m ansys.aedt.toolkits.radar_explorer.run_toolkit
 
 Developer installation
 ----------------------
@@ -53,7 +53,7 @@ Developer installation
 
    .. code:: bash
 
-      pip install -e .[tests,doc]
+      uv sync --extra ui --group dev
 
 #. Verify your development installation:
 
@@ -116,7 +116,7 @@ For building documentation, you can run the usual rules provided in the
 
 .. code:: bash
 
-    pip install -e .[doc]
+    uv sync --group doc
     doc/make.bat html
     # subsequently open the documentation with:
     <your_browser_name> doc/html/index.html
