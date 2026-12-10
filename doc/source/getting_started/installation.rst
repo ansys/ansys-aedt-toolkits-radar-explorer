@@ -80,7 +80,7 @@ To uninstall the Radar Explorer Toolkit, follow these steps:
 Install the toolkit with Python
 ===============================
 
-Install the Radar Explorer Toolkit from PyPI like any other open source Python package. You can install both the backend (AI) and user interface (UI) methods or only the backend methods.
+Install the Radar Explorer Toolkit from PyPI like any other open source Python package. You can install the API with or without the desktop user interface (UI).
 
 .. note::
     - If you have an existing virtual environment, skip step 1.
@@ -101,25 +101,25 @@ Install the Radar Explorer Toolkit from PyPI like any other open source Python p
        .venv\Scripts\activate.bat
 
        # Activate it in Windows PowerShell
-       .venv\Scripts\ActivateT.op si1
+       .venv\Scripts\Activate.ps1
 
-#. To install both the backend and UI methods from the GitHub repository:
+#. To install both the API and UI:
 
    .. code:: bash
 
-       python -m pip install ansys-aedt-toolkits-radar-explorer[all]
+       python -m pip install "ansys-aedt-toolkits-radar-explorer[ui]"
 
-#. To install only the backend methods:
+   For API-only use, install without the ``ui`` extra instead:
 
    .. code:: bash
 
        pip install ansys-aedt-toolkits-radar-explorer
 
-#. If you installed both the backend and UI methods, launch the toolkit:
+#. If you installed the UI extra, launch the toolkit:
 
    .. code:: bash
 
-       python .venv\Lib\site-packages\ansys\aedt\toolkits\radar_explorer\run_toolkit.py
+       python -m ansys.aedt.toolkits.radar_explorer.run_toolkit
 
    .. image:: ../_static/radar_settings.png
         :width: 800

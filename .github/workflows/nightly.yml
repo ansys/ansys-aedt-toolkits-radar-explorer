@@ -277,7 +277,7 @@ jobs:
           prune-cache: true
 
       - name: Install packages for testing
-        run: uv sync --frozen --group tests --no-dev
+        run: uv sync --frozen --extra ui --group tests --no-dev
 
       - name: Test API
         timeout-minutes: 30
@@ -366,7 +366,7 @@ jobs:
           prune-cache: true
 
       - name: Install packages for testing
-        run: uv sync --frozen --group tests --no-dev
+        run: uv sync --frozen --extra ui --group tests --no-dev
 
       - name: Test API
         timeout-minutes: 15
