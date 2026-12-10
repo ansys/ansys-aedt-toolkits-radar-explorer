@@ -91,6 +91,8 @@ To modify the toolkit, clone the repository and let `uv <https://docs.astral.sh/
 
 .. code:: bash
 
+   pip install "ansys-aedt-toolkits-radar-explorer[ui]"
+   python -m ansys.aedt.toolkits.radar_explorer.run_toolkit   # desktop app
    git clone https://github.com/ansys/ansys-aedt-toolkits-radar-explorer
    cd ansys-aedt-toolkits-radar-explorer
    uv sync --group dev
@@ -103,6 +105,8 @@ Launch the desktop app from ``src/ansys/aedt/toolkits/radar_explorer/run_toolkit
 
 To run the commands without ``uv run``, activate the environment first with
 ``source .venv/bin/activate`` on Linux or ``.venv\Scripts\activate`` on Windows.
+
+For API-only use, install ``ansys-aedt-toolkits-radar-explorer`` without the ``ui`` extra.
 
 See the `documentation <https://aedt.radar.explorer.toolkit.docs.pyansys.com>`_ for the user guide,
 examples and API reference. Report bugs and request features on the `Issues <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/issues>`_
