@@ -56,10 +56,53 @@ the desktop app or from Python. It requires AEDT 2025 R2 or later.
 Get started
 ~~~~~~~~~~~
 
+Download the installer
+----------------------
+
+The easiest way to use the toolkit is the ready-to-run installer. Each
+`release <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/releases/latest>`_ includes:
+
+* **Windows**: ``Radar-Explorer-Toolkit-Installer-windows.exe``
+* **Ubuntu 22.04**: ``Radar-Explorer-Toolkit-Installer-ubuntu_22_04.zip``
+* **Ubuntu 24.04**: ``Radar-Explorer-Toolkit-Installer-ubuntu_24_04.zip``
+
+On Windows, run the installer and launch **Radar Explorer Toolkit** from the Start menu. On
+Ubuntu, unzip the archive, run ``./installer.sh`` and launch **Radar Explorer Toolkit** from the
+applications menu. The `installation guide <https://aedt.radar.explorer.toolkit.docs.pyansys.com/version/stable/getting_started/installation.html>`_
+lists the Linux prerequisites.
+
+Install from PyPI
+-----------------
+
+To use the toolkit from Python, install it with `uv <https://docs.astral.sh/uv/>`_ in a virtual
+environment:
+
 .. code:: bash
 
-   pip install ansys-aedt-toolkits-radar-explorer
-   python -m ansys.aedt.toolkits.radar_explorer.run_toolkit   # desktop app
+   uv venv
+   uv pip install ansys-aedt-toolkits-radar-explorer
+   uv run python -m ansys.aedt.toolkits.radar_explorer.run_toolkit   # desktop app
+
+Run from source
+---------------
+
+To modify the toolkit, clone the repository and let `uv <https://docs.astral.sh/uv/>`_ create the
+``.venv`` virtual environment with the development dependencies:
+
+.. code:: bash
+
+   git clone https://github.com/ansys/ansys-aedt-toolkits-radar-explorer
+   cd ansys-aedt-toolkits-radar-explorer
+   uv sync --group dev
+
+Launch the desktop app from ``src/ansys/aedt/toolkits/radar_explorer/run_toolkit.py``:
+
+.. code:: bash
+
+   uv run python src/ansys/aedt/toolkits/radar_explorer/run_toolkit.py
+
+To run the commands without ``uv run``, activate the environment first with
+``source .venv/bin/activate`` on Linux or ``.venv\Scripts\activate`` on Windows.
 
 See the `documentation <https://aedt.radar.explorer.toolkit.docs.pyansys.com>`_ for the user guide,
 examples and API reference. Report bugs and request features on the `Issues <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/issues>`_
