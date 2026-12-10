@@ -1,3 +1,7 @@
+.. image:: https://raw.githubusercontent.com/ansys/ansys-aedt-toolkits-radar-explorer/main/doc/source/_static/banner.svg
+   :alt: Radar Explorer Toolkit: import a geometry, define the radar scenario and explore RCS, range, waterfall and ISAR results in AEDT.
+   :width: 100%
+
 Radar Explorer Toolkit
 ======================
 
@@ -23,29 +27,46 @@ Radar Explorer Toolkit
    :target: https://github.com/astral-sh/ruff
    :alt: Ruff
 
-The Radar Explorer Toolkit provides a user-friendly interface for creating and analyzing radar simulations. It simplifies the creation and modification of simulations, visualizes results, and generates reports, offering flexibility for customization. It equips engineers with preprocessing and postprocessing radar tools. It supports various simulation modes, including RCS, range profiles, waterfall, and 2D/3D ISAR.
+The **Radar Explorer Toolkit** sets up, solves and postprocesses radar simulations in
+`Ansys Electronics Desktop <https://www.ansys.com/products/electronics>`_ (AEDT) with the
+SBR+ solver. Load a design or import a CAD model, define the incident wave and radar mode,
+then explore RCS, range profiles, waterfall plots and 2D/3D ISAR images in 3D. Use it from
+the desktop app or from Python. It requires AEDT 2025 R2 or later.
 
-Requirements
-~~~~~~~~~~~~
-This toolkit requires Ansys Electronics Desktop (AEDT) 2025 R2 or later.
+.. list-table::
+   :widths: 50 50
 
-Documentation and issues
-~~~~~~~~~~~~~~~~~~~~~~~~
-Documentation for the latest stable release is hosted at
-`Radar Explorer Toolkit <https://aedt.radar.explorer.toolkit.docs.pyansys.com>`_.
+   * - .. image:: https://raw.githubusercontent.com/ansys/ansys-aedt-toolkits-radar-explorer/main/doc/source/_static/import_geometries_loaded.png
+          :alt: Car CAD model imported into the toolkit 3D view
 
-In the upper right corner of the documentation's title bar, there is an option for switching from viewing the documentation for the latest stable release to viewing the documentation for the development version or previously released versions.
+       **Import a design or geometry**
+     - .. image:: https://raw.githubusercontent.com/ansys/ansys-aedt-toolkits-radar-explorer/main/doc/source/_static/incident_wave.png
+          :alt: Incident wave settings with a preview of the plane wave around the car
 
-On the repository's `Issues <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/issues>`_ page, you can create issues to submit questions, report bugs, and request new features.
+       **Define the radar scenario**
+   * - .. image:: https://raw.githubusercontent.com/ansys/ansys-aedt-toolkits-radar-explorer/main/doc/source/_static/rcs_3d_car.png
+          :alt: 3D RCS line plot overlaid on the car model
 
+       **Plot RCS in 3D**
+     - .. image:: https://raw.githubusercontent.com/ansys/ansys-aedt-toolkits-radar-explorer/main/doc/source/_static/isar_2d_3d_car.png
+          :alt: 2D ISAR image under the car model
 
-Distributing
-~~~~~~~~~~~~
-This project is intended to be open source. For now, internal users can download project assets from the repository's `Releases <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/releases>`__ page.
+       **Generate ISAR images**
 
+Get started
+~~~~~~~~~~~
+
+.. code:: bash
+
+   pip install ansys-aedt-toolkits-radar-explorer
+   python -m ansys.aedt.toolkits.radar_explorer.run_toolkit   # desktop app
+
+See the `documentation <https://aedt.radar.explorer.toolkit.docs.pyansys.com>`_ for the user guide,
+examples and API reference. Report bugs and request features on the `Issues <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/issues>`_
+page, or ask questions in the `Ansys Developer forum <https://discuss.ansys.com/>`_.
 
 License
 ~~~~~~~
-This toolkit is licensed under the Apache-2.0 license.
-
-This module makes no commercial claim over Ansys. Using the interactive control of this toolkit requires a legally licensed local copy of AEDT. For more information about AEDT, visit the `Ansys Electronics <https://www.ansys.com/products/electronics>`_ page on the Ansys website.
+Apache-2.0 licensed. Using the toolkit requires a legally licensed copy of AEDT. See
+`SECURITY.md <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/blob/main/SECURITY.md>`_ for supported versions and how to report
+vulnerabilities.
