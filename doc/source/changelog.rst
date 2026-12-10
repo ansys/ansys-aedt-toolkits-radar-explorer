@@ -9,6 +9,177 @@ This document contains the release notes for the project.
 
 .. towncrier release notes start
 
+`0.4.0 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/releases/tag/v0.4.0>`_ - December 10, 2026
+==============================================================================================================
+
+.. tab-set::
+
+
+  .. tab-item:: Documentation
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Update README.rst badge
+          - `#73 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/73>`_
+
+        * - Update \`\`CONTRIBUTORS.md\`\` with the latest contributors
+          - `#104 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/104>`_
+
+        * - Improve README with banner and screenshots
+          - `#172 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/172>`_
+
+        * - Improve Get started section in README
+          - `#174 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/174>`_
+
+
+  .. tab-item:: Dependencies
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Bump codecov/codecov-action from 6.0.0 to 6.0.1
+          - `#67 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/67>`_
+
+        * - Bump astral-sh/setup-uv from 8.1.0 to 8.2.0
+          - `#69 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/69>`_
+
+        * - Bump actions/checkout from 6.0.2 to 6.0.3
+          - `#70 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/70>`_
+
+        * - Bump prek from 0.4.1 to 0.4.4
+          - `#72 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/72>`_
+
+        * - Bump codecov/codecov-action from 6.0.1 to 7.0.0
+          - `#74 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/74>`_
+
+        * - Bump check-jsonschema from 0.37.2 to 0.37.2
+          - `#75 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/75>`_
+
+        * - Bump ruff-pre-commit from v0.15.14 to 0.15.16
+          - `#76 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/76>`_
+
+        * - Bump pyaedt from 1.0.1 to 1.1.0
+          - `#77 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/77>`_
+
+        * - Bump ruff-pre-commit from v0.15.16 to 0.15.17
+          - `#78 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/78>`_
+
+        * - Bump ansys-sphinx-theme from 1.8.2 to 1.9.0
+          - `#79 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/79>`_
+
+        * - Bump softprops/action-gh-release from 3.0.0 to 3.0.1
+          - `#81 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/81>`_
+
+        * - Bump actions/checkout from 6.0.3 to 7.0.0
+          - `#82 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/82>`_
+
+        * - Bump pre-commit-hooks from v0.7.2 to 0.8.0
+          - `#83 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/83>`_
+
+        * - Bump prek from 0.4.4 to 0.4.5
+          - `#85 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/85>`_
+
+        * - Bump jupyterlab from 4.5.8 to 4.6.0
+          - `#86 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/86>`_
+
+        * - Bump pytest from 9.0.3 to 9.1.1
+          - `#87 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/87>`_
+
+        * - Bump pyinstaller from 6.20.0 to 6.21.0
+          - `#88 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/88>`_
+
+        * - Bump ruff-pre-commit from v0.15.17 to 0.15.20
+          - `#91 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/91>`_
+
+        * - Bump actions/setup-python from 6.2.0 to 6.3.0
+          - `#92 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/92>`_
+
+        * - Bump jupytext from 1.19.3 to 1.19.4
+          - `#93 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/93>`_
+
+        * - Bump pyaedt from 1.1.0 to 1.2.0
+          - `#94 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/94>`_
+
+        * - Bump ansys/actions/check-pr-title from 10.3.2 to 10.3.3
+          - `#96 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/96>`_
+
+        * - Bump ansys/actions/doc-style from 10.3.2 to 10.3.3
+          - `#97 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/97>`_
+
+        * - Bump check-jsonschema from 0.37.3 to 0.37.4
+          - `#98 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/98>`_
+
+        * - Bump prek from 0.4.5 to 0.4.6
+          - `#99 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/99>`_
+
+        * - Bump ansys/actions/build-library from 10.3.2 to 10.3.3
+          - `#100 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/100>`_
+
+        * - Bump ansys/actions/release-github from 10.3.2 to 10.3.3
+          - `#101 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/101>`_
+
+        * - Bump ansys/actions/doc-deploy-changelog from 10.3.2 to 10.3.3
+          - `#102 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/102>`_
+
+        * - Bump jupyterlab from 4.6.0 to 4.6.1
+          - `#103 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/103>`_
+
+        * - Bump ansys/actions/doc-deploy-changelog from 10.3.3 to 10.3.4
+          - `#105 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/105>`_
+
+        * - Bump the precommit group with 2 updates
+          - `#125 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/125>`_, `#169 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/169>`_
+
+        * - Bump pyaedt from 1.2.0 to 1.4.0 in the direct-dependencies group across 1 directory
+          - `#128 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/128>`_
+
+        * - Update flit-core requirement from <4,>=3.2 to >=3.2,<5 in the transitive-dependencies group across 1 directory
+          - `#129 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/129>`_
+
+        * - Combine dependency updates
+          - `#168 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/168>`_
+
+        * - Bump the actions group with 13 updates
+          - `#170 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/170>`_
+
+
+  .. tab-item:: Maintenance
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Update CHANGELOG for v0.3.0
+          - `#65 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/65>`_
+
+        * - Bump v0.4.0dev0
+          - `#66 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/66>`_
+
+        * - Use uv lock file and various project updates
+          - `#68 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/68>`_
+
+        * - Update missing or outdated files
+          - `#90 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/90>`_, `#165 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/165>`_
+
+        * - Dependabot groups and patch updates
+          - `#122 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/122>`_
+
+        * - Update ansys/actions to v11.1.3 and upgrade uv.lock file
+          - `#151 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/151>`_
+
+        * - Bump pypa/gh-action-pypi-publish to v1.14.3
+          - `#155 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/155>`_
+
+        * - Build documentation on the self-hosted Linux runner
+          - `#167 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/167>`_
+
+        * - UI independent and 3.15 compatibility
+          - `#173 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/pull/173>`_
+
+
 `0.3.0 <https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/releases/tag/v0.3.0>`_ - May 25, 2026
 =========================================================================================================
 
