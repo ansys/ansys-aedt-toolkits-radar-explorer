@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Radar Explorer Toolkit</title>
+  <desc id="d">A radar scope sweeps over target returns while the toolkit workflow is listed: import a geometry, define the radar scenario, solve, and postprocess RCS, range profiles, waterfall and ISAR images.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb71b" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ffb71b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb71b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffb71b" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="12" fill="#0d1117"/>
+
+  <g font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace">
+    <text x="40" y="84" font-size="40" fill="#e6edf3"><tspan fill="#ffb71b">&gt;</tspan> radar-explorer</text>
+    <text x="40" y="116" font-size="16" fill="#8b949e">set up, solve and postprocess radar scenarios in Ansys AEDT</text>
+    <text x="40" y="166" font-size="17" fill="#e6edf3">/workflow</text>
+    <text x="44" y="200" font-size="16" fill="#8b949e">├─</text><circle cx="80" cy="195" r="5" fill="#7ee787"/>
+    <text x="94" y="200" font-size="16" fill="#e6edf3">import</text><text x="200" y="200" font-size="16" fill="#8b949e">AEDT designs or CAD geometry</text>
+    <text x="44" y="228" font-size="16" fill="#8b949e">├─</text><circle cx="80" cy="223" r="5" fill="#d2a8ff"/>
+    <text x="94" y="228" font-size="16" fill="#e6edf3">scenario</text><text x="200" y="228" font-size="16" fill="#8b949e">incident wave and radar mode</text>
+    <text x="44" y="256" font-size="16" fill="#8b949e">└─</text><circle cx="80" cy="251" r="5" fill="#ffb71b"/>
+    <text x="94" y="256" font-size="16" fill="#e6edf3">explore</text><text x="200" y="256" font-size="16" fill="#8b949e">RCS, range profile, waterfall, ISAR</text>
+  </g>
+
+  <g transform="translate(920 150)">
+    <circle r="135" fill="url(#glow)"/>
+    <g fill="none" stroke="#3fb950" stroke-opacity="0.45">
+      <circle r="120"/>
+      <circle r="85"/>
+      <circle r="50"/>
+      <path d="M-120 0 H120 M0 -120 V120"/>
+    </g>
+    <g>
+      <path d="M0 0 L120 0 A120 120 0 0 0 103.9 -60 Z" fill="url(#sweep)"/>
+      <line x1="0" y1="0" x2="120" y2="0" stroke="#ffb71b" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g fill="#ffb71b">
+      <circle cx="58" cy="-62" r="4">
+        <animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-74" cy="-30" r="3.5">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-30" cy="80" r="3">
+        <animate attributeName="opacity" values="0.6;0.2;1;0.6" dur="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle r="4" fill="#e6edf3"/>
+  </g>
+</svg>
