@@ -5,23 +5,29 @@
 Radar Explorer Toolkit
 ======================
 
-|pyansys| |PythonVersion| |Nightly CI| |Apache| |coverage| |ruff|
+|pyansys| |pypi| |PyPIact| |PythonVersion| |Nightly| |coverage| |Apache| |ruff|
 
 .. |pyansys| image:: https://img.shields.io/badge/Py-Ansys-ffc107.svg?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAABDklEQVQ4jWNgoDfg5mD8vE7q/3bpVyskbW0sMRUwofHD7Dh5OBkZGBgW7/3W2tZpa2tLQEOyOzeEsfumlK2tbVpaGj4N6jIs1lpsDAwMJ278sveMY2BgCA0NFRISwqkhyQ1q/Nyd3zg4OBgYGNjZ2ePi4rB5loGBhZnhxTLJ/9ulv26Q4uVk1NXV/f///////69du4Zdg78lx//t0v+3S88rFISInD59GqIH2esIJ8G9O2/XVwhjzpw5EAam1xkkBJn/bJX+v1365hxxuCAfH9+3b9/+////48cPuNehNsS7cDEzMTAwMMzb+Q2u4dOnT2vWrMHu9ZtzxP9vl/69RVpCkBlZ3N7enoDXBwEAAA+YYitOilMVAAAAAElFTkSuQmCC
    :target: https://docs.pyansys.com/
    :alt: PyAnsys
 
+.. |pypi| image:: https://img.shields.io/pypi/v/ansys-aedt-toolkits-radar-explorer.svg?logo=python&logoColor=white
+   :target: https://pypi.org/project/ansys-aedt-toolkits-radar-explorer/
+
+.. |PyPIact| image:: https://static.pepy.tech/badge/ansys-aedt-toolkits-radar-explorer/month
+   :target: https://www.pepy.tech/projects/ansys-aedt-toolkits-radar-explorer
+
 .. |PythonVersion| image:: https://img.shields.io/badge/python-3.12+-blue.svg
    :target: https://www.python.org/downloads/
 
-.. |Nightly CI| image:: https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/actions/workflows/nightly.yml/badge.svg
+.. |Nightly| image:: https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/actions/workflows/nightly.yml/badge.svg
    :target: https://github.com/ansys/ansys-aedt-toolkits-radar-explorer/actions/workflows/nightly.yml
-
-.. |Apache| image:: https://img.shields.io/badge/License-Apache%202.0-blue.svg
-   :target: https://opensource.org/licenses/Apache-2.0
 
 .. |coverage| image:: https://codecov.io/gh/ansys/ansys-aedt-toolkits-radar-explorer/branch/main/graph/badge.svg
    :target: https://codecov.io/gh/ansys/ansys-aedt-toolkits-radar-explorer
+
+.. |Apache| image:: https://img.shields.io/badge/License-Apache%202.0-blue.svg
+   :target: https://opensource.org/licenses/Apache-2.0
 
 .. |ruff| image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json
    :target: https://github.com/astral-sh/ruff
