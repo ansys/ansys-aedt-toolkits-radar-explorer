@@ -53,7 +53,7 @@ class MonostaticRCSData(object):
     --------
     >>> from ansys.aedt.core import Hfss
     >>> from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSData
-    >>> app = Hfss(version="2026.1", design="Antenna")
+    >>> app = Hfss(version="2027.1", design="Antenna")
     >>> data = app.get_rcs_data()
     >>> metadata_file = data.metadata_file
     >>> app.release_desktop()
@@ -866,7 +866,7 @@ class MonostaticRCSPlotter(object):
     >>> from ansys.aedt.core import Hfss
     >>> from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSData
     >>> from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSPlotter
-    >>> app = Hfss(version="2026.1", design="Antenna")
+    >>> app = Hfss(version="2027.1", design="Antenna")
     >>> data = app.get_rcs_data()
     >>> metadata_file = data.metadata_file
     >>> app.release_desktop()
