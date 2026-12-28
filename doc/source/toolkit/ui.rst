@@ -9,6 +9,9 @@ This section explains how to use the Radar Explorer Toolkit. It assumes that you
    :alt: Settings tab
    :align: center
 
+.. vale Google.TableHeadings = NO
+.. vale Google.TableHeadingPunctuation = NO
+
 .. grid:: 2
 
    .. grid-item-card:: Settings
@@ -45,6 +48,9 @@ This section explains how to use the Radar Explorer Toolkit. It assumes that you
             :margin: 2 2 0 0
 
             Learn about 2D postprocessing.
+
+.. vale Google.TableHeadingPunctuation = YES
+.. vale Google.TableHeadings = YES
 
 .. toctree::
    :hidden:

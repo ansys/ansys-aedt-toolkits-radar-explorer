@@ -48,7 +48,7 @@ from typing import Optional
 from ansys.aedt.core.generic.settings import settings
 import pytest
 
-DEFAULT_CONFIG = {"desktop_version": "2026.1", "non_graphical": True, "use_grpc": True, "debug": False}
+DEFAULT_CONFIG = {"desktop_version": "2027.1", "non_graphical": True, "use_grpc": True, "debug": False}
 LOCAL_CFG_FILE = "local_config.json"
 PROJECT_NAME = "Test"
 

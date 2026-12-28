@@ -28,7 +28,7 @@ from ansys.aedt.toolkits.radar_explorer.rcs_visualization import MonostaticRCSPl
 
 # ## Set AEDT version
 
-aedt_version = "2026.1"
+aedt_version = "2027.1"
 
 # ## Set non-graphical mode
 
